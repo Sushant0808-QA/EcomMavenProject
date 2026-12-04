@@ -25,6 +25,11 @@ public class login1 extends basePage{
 		emaillog.sendKeys(email);
 	}
 	
+	public WebElement getEmailElement()
+	{
+		return emaillog;
+	}
+	
 	public void addpass(String password)
 	{
 		passlog.sendKeys(password);

@@ -4,20 +4,13 @@
   <test thread-count="5" parallel="tests" name="Testparalleledge(failed)">
     <parameter name="Browser" value="chrome"/>
     <classes>
-      <class name="testCases.TC003_Login_using_propertiesfile">
-        <methods>
-          <include name="login"/>
-          <include name="teardown"/>
-          <include name="setup"/>
-        </methods>
-      </class> <!-- testCases.TC003_Login_using_propertiesfile -->
-      <class name="testCases.TC004_Login_InvaliData">
+      <class name="testCases.TC005_Tablet_Module">
         <methods>
           <include name="teardown"/>
-          <include name="loginT"/>
+          <include name="Add_To_Cart"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.TC004_Login_InvaliData -->
+      </class> <!-- testCases.TC005_Tablet_Module -->
     </classes>
   </test> <!-- Testparalleledge(failed) -->
 </suite> <!-- Failed suite [Suiteparallel] -->

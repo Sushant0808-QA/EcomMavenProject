@@ -18,6 +18,7 @@ public class MyAccount_page extends basePage{
 	WebElement lnkLogout;
 	
 	
+	
 	public Boolean  my_account()
 	{
 		try {

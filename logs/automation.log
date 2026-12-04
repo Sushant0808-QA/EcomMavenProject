@@ -184,3 +184,20 @@
 2026-12-04 13:14:02 INFO  TC001_AcntRegistration:29 - provide customer details
 2026-12-04 13:14:03 INFO  TC001_AcntRegistration:41 - Validation expected message
 2026-12-04 13:14:05 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 18:04:13 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml
+
+2026-12-04 18:04:18 INFO  TC004_Login_DDT:17 - **** Starting TC_003_LoginDDT *****
+2026-12-04 18:04:21 INFO  TC004_Login_DDT:76 - **** Finished TC_003_LoginDDT *****
+2026-12-04 18:04:21 INFO  TC004_Login_DDT:17 - **** Starting TC_003_LoginDDT *****
+2026-12-04 18:04:32 INFO  TC004_Login_DDT:76 - **** Finished TC_003_LoginDDT *****
+2026-12-04 18:04:32 INFO  TC004_Login_DDT:17 - **** Starting TC_003_LoginDDT *****
+2026-12-04 18:04:34 INFO  TC004_Login_DDT:76 - **** Finished TC_003_LoginDDT *****
+2026-12-04 18:04:34 INFO  TC004_Login_DDT:17 - **** Starting TC_003_LoginDDT *****
+2026-12-04 18:04:34 INFO  TC004_Login_DDT:17 - **** Starting TC_003_LoginDDT *****
+2026-12-04 18:05:06 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml
+
+2026-12-04 18:05:36 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml
+
