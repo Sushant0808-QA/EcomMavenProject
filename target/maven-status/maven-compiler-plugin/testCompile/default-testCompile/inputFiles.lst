@@ -1,0 +1,15 @@
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\pageObject\basePage.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\pageObject\HomePage.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\pageObject\login1.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\pageObject\MyAccount_page.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\pageObject\RegistrationPage.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testBase\BaseClass.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\TC001_AcntRegistration.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\TC002_Staticregistartion.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\TC003_Login_using_propertiesfile.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\TC004_Login_DDT.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\TC004_Login_InvaliData.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\utilities\DataProviders.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\utilities\DataProviders2.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\utilities\Excelutility.java
+C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\utilities\ExtentReportManager.java

@@ -1,0 +1,186 @@
+2026-12-04 10:43:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml
+
+2026-12-04 10:43:10 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 10:43:10 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 10:43:11 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 10:43:11 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 10:43:13 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 10:43:13 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 11:22:25 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 11:22:25 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 11:22:25 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 11:22:25 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 11:22:27 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 11:22:27 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 11:23:42 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 11:23:42 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 11:23:42 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 11:23:42 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 11:23:44 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 11:23:44 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 12:51:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\groupstestng.xml
+
+2026-12-04 12:52:23 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 12:52:23 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 12:52:23 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 12:52:23 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 12:52:25 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 12:52:25 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 12:53:32 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\groupstestng.xml
+
+2026-12-04 12:53:35 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 12:53:35 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 12:53:35 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 12:53:35 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 12:53:37 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 12:53:37 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 12:55:04 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 12:55:04 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 12:55:04 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 12:55:04 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 12:55:06 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 12:55:06 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 12:59:06 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 12:59:06 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 12:59:06 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 12:59:06 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 12:59:08 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 12:59:09 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\AppData\Local\Temp\testng-eclipse--594029270\testng-customsuite.xml
+
+2026-12-04 13:08:45 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@42721fe: 60 ms
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@3bcbb589: 17 ms
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@18920cc: 11 ms
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@2d1dee39: 11 ms
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@acdb094: 8 ms
+2026-12-04 13:08:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@674bd420: 1 ms
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:22 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\AppData\Local\Temp\testng-eclipse--840391160\testng-customsuite.xml
+
+2026-12-04 13:09:22 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2026-12-04 13:09:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@5f9678e1: 54 ms
+2026-12-04 13:09:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2807bdeb: 15 ms
+2026-12-04 13:09:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@6ff65192: 12 ms
+2026-12-04 13:09:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6622fc65: 8 ms
+2026-12-04 13:09:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@5e1fa5b1: 7 ms
+2026-12-04 13:09:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6b00f608: 0 ms
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\AppData\Local\Temp\testng-eclipse-750945615\testng-customsuite.xml
+
+2026-12-04 13:09:34 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@301ec38b: 51 ms
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@fade1fc: 15 ms
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@31000e60: 13 ms
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4b45dcb8: 8 ms
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@732f29af: 7 ms
+2026-12-04 13:09:34 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@d3957fe: 0 ms
+2026-12-04 13:11:53 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml
+
+2026-12-04 13:11:56 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 13:11:56 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 13:11:56 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 13:11:56 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 13:11:59 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 13:11:59 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-04 13:14:02 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-04 13:14:02 INFO  TC001_AcntRegistration:21 - click on my account
+2026-12-04 13:14:02 INFO  TC001_AcntRegistration:24 - click on registar button
+2026-12-04 13:14:02 INFO  TC001_AcntRegistration:29 - provide customer details
+2026-12-04 13:14:03 INFO  TC001_AcntRegistration:41 - Validation expected message
+2026-12-04 13:14:05 INFO  TC001_AcntRegistration:53 -  test case finished

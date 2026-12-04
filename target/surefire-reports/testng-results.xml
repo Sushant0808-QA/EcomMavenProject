@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-04T13:13:59 IST" name="Suiteparallel" finished-at="2026-12-04T13:14:30 IST" duration-ms="30509">
+    <groups>
+      <group name="Regression">
+        <method signature="TC004_Login_InvaliData.open_loginpage1()[pri:1, instance:testCases.TC004_Login_InvaliData@5026735c]" name="open_loginpage1" class="testCases.TC004_Login_InvaliData"/>
+        <method signature="TC004_Login_InvaliData.loginT()[pri:2, instance:testCases.TC004_Login_InvaliData@5026735c]" name="loginT" class="testCases.TC004_Login_InvaliData"/>
+      </group> <!-- Regression -->
+      <group name="smoke">
+        <method signature="TC003_Login_using_propertiesfile.open_loginpage()[pri:1, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" name="open_loginpage" class="testCases.TC003_Login_using_propertiesfile"/>
+        <method signature="TC003_Login_using_propertiesfile.login()[pri:2, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" name="login" class="testCases.TC003_Login_using_propertiesfile"/>
+        <method signature="TC001_AcntRegistration.acntreg()[pri:0, instance:testCases.TC001_AcntRegistration@b978d10]" name="acntreg" class="testCases.TC001_AcntRegistration"/>
+      </group> <!-- smoke -->
+      <group name="master">
+        <method signature="TC003_Login_using_propertiesfile.open_loginpage()[pri:1, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" name="open_loginpage" class="testCases.TC003_Login_using_propertiesfile"/>
+        <method signature="TC004_Login_InvaliData.open_loginpage1()[pri:1, instance:testCases.TC004_Login_InvaliData@5026735c]" name="open_loginpage1" class="testCases.TC004_Login_InvaliData"/>
+        <method signature="TC003_Login_using_propertiesfile.login()[pri:2, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" name="login" class="testCases.TC003_Login_using_propertiesfile"/>
+        <method signature="TC004_Login_InvaliData.loginT()[pri:2, instance:testCases.TC004_Login_InvaliData@5026735c]" name="loginT" class="testCases.TC004_Login_InvaliData"/>
+        <method signature="TC001_AcntRegistration.acntreg()[pri:0, instance:testCases.TC001_AcntRegistration@b978d10]" name="acntreg" class="testCases.TC001_AcntRegistration"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2026-12-04T13:13:59 IST" name="Testparalleledge" finished-at="2026-12-04T13:14:30 IST" duration-ms="30509">
+      <class name="testCases.TC001_AcntRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC001_AcntRegistration@b978d10]" started-at="2026-12-04T13:13:59 IST" name="setup" finished-at="2026-12-04T13:14:02 IST" duration-ms="2850" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="acntreg()[pri:0, instance:testCases.TC001_AcntRegistration@b978d10]" started-at="2026-12-04T13:14:02 IST" name="acntreg" finished-at="2026-12-04T13:14:05 IST" duration-ms="2905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acntreg -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC001_AcntRegistration@b978d10]" started-at="2026-12-04T13:14:05 IST" name="teardown" finished-at="2026-12-04T13:14:05 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC001_AcntRegistration -->
+      <class name="testCases.TC004_Login_InvaliData">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC004_Login_InvaliData@5026735c]" started-at="2026-12-04T13:14:08 IST" name="setup" finished-at="2026-12-04T13:14:10 IST" duration-ms="2057" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="open_loginpage1()[pri:1, instance:testCases.TC004_Login_InvaliData@5026735c]" started-at="2026-12-04T13:14:10 IST" name="open_loginpage1" finished-at="2026-12-04T13:14:10 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open_loginpage1 -->
+        <test-method signature="loginT()[pri:2, instance:testCases.TC004_Login_InvaliData@5026735c]" started-at="2026-12-04T13:14:15 IST" name="loginT" finished-at="2026-12-04T13:14:26 IST" duration-ms="11024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginT -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC004_Login_InvaliData@5026735c]" started-at="2026-12-04T13:14:26 IST" name="teardown" finished-at="2026-12-04T13:14:27 IST" duration-ms="750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC004_Login_InvaliData -->
+      <class name="testCases.TC002_Staticregistartion">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC002_Staticregistartion@7cbd9d24]" started-at="2026-12-04T13:14:10 IST" name="setup" finished-at="2026-12-04T13:14:12 IST" duration-ms="2101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="openregistrpage()[pri:1, instance:testCases.TC002_Staticregistartion@7cbd9d24]" started-at="2026-12-04T13:14:12 IST" name="openregistrpage" finished-at="2026-12-04T13:14:13 IST" duration-ms="560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openregistrpage -->
+        <test-method signature="register()[pri:2, instance:testCases.TC002_Staticregistartion@7cbd9d24]" started-at="2026-12-04T13:14:27 IST" name="register" finished-at="2026-12-04T13:14:29 IST" depends-on-methods="testCases.TC002_Staticregistartion.openregistrpage" duration-ms="2534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC002_Staticregistartion@7cbd9d24]" started-at="2026-12-04T13:14:29 IST" name="teardown" finished-at="2026-12-04T13:14:30 IST" duration-ms="496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC002_Staticregistartion -->
+      <class name="testCases.TC003_Login_using_propertiesfile">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" started-at="2026-12-04T13:14:05 IST" name="setup" finished-at="2026-12-04T13:14:07 IST" duration-ms="2001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="open_loginpage()[pri:1, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" started-at="2026-12-04T13:14:07 IST" name="open_loginpage" finished-at="2026-12-04T13:14:08 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open_loginpage -->
+        <test-method signature="login()[pri:2, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" started-at="2026-12-04T13:14:13 IST" name="login" finished-at="2026-12-04T13:14:14 IST" duration-ms="1635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC003_Login_using_propertiesfile@1672fe87]" started-at="2026-12-04T13:14:14 IST" name="teardown" finished-at="2026-12-04T13:14:15 IST" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC003_Login_using_propertiesfile -->
+    </test> <!-- Testparalleledge -->
+  </suite> <!-- Suiteparallel -->
+</testng-results>
