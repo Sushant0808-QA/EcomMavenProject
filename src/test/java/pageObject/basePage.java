@@ -15,3 +15,4 @@ public class basePage {
         PageFactory.initElements(driver, this);
     }
 }
+	

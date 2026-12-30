@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suiteparallel" class="navigator-link">
-              <span class="suite-name border-passed">Suiteparallel</span>
+              <span class="suite-name border-failed">Suiteparallel</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Suiteparallel" class="navigator-link ">
-                    <span>C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml</span>
+                    <span>C:\Users\susha\eclipse-workspace\EcomMavenProject\testng.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -60,7 +60,7 @@
                 </li>
                 <li>
                   <a href="#" panel-name="group-Suiteparallel" class="navigator-link ">
-                    <span>0 groups</span>
+                    <span>4 groups</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">2 methods,   2 passed</span>
+                    <span class="method-stats">7 methods, 1 failed,   6 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suiteparallel" class="hide-methods failed suite-Suiteparallel"> (hide)</a> <!-- hide-methods failed suite-Suiteparallel -->
+                      <a href="#" panel-name="suite-Suiteparallel" class="show-methods failed suite-Suiteparallel"> (show)</a> <!-- show-methods failed suite-Suiteparallel -->
+                    </span>
+                    <div class="method-list-content failed suite-Suiteparallel">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.TC005_Tablet_Module" class="method navigator-link" hash-for-method="Add_To_Cart">Add_To_Cart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suiteparallel -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,12 +117,32 @@
                     <div class="method-list-content passed suite-Suiteparallel">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.TC005_Tablet_Module" class="method navigator-link" hash-for-method="Add_To_Cart">Add_To_Cart</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.LoginFunctionality1" class="method navigator-link" hash-for-method="TC_LF_001">TC_LF_001</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.LoginFunctionality1" class="method navigator-link" hash-for-method="TC_LF_002">TC_LF_002</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.TC001_AcntRegistration" class="method navigator-link" hash-for-method="acntreg">acntreg</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suiteparallel" title="testCases.TC005_Tablet_Module" class="method navigator-link" hash-for-method="login">login</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.TC002_Staticregistartion" class="method navigator-link" hash-for-method="openregistrpage">openregistrpage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suiteparallel" title="testCases.TC002_Staticregistartion" class="method navigator-link" hash-for-method="register">register</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Suiteparallel -->
@@ -123,9 +157,9 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suiteparallel" class="panel Suiteparallel">
-          <div class="suite-Suiteparallel-class-passed">
+          <div class="suite-Suiteparallel-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
+              <img src="failed.png"/>
               <span class="class-name">testCases.TC005_Tablet_Module</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -134,8 +168,67 @@
                   <a name="Add_To_Cart">
                   </a> <!-- Add_To_Cart -->
                   <span class="method-name">Add_To_Cart</span>
+                  <div class="stack-trace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.13.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [59ac5decb38f555dc069901846646cb0, isElementDisplayed {id=f.6A8DB400614AEC663E39E9DDD592125C.d.6ABDB24D29F3881687DF5494BDD868B6.e.300}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\susha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51320}, goog:processID: 12448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51320/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (59ac5decb38f555dc069901846646cb0)] -&gt; xpath: //a[text()=&apos;Tablets&apos;]]
+Session ID: 59ac5decb38f555dc069901846646cb0
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy31.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:365)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:351)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:348)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:210)
+	at testCases.TC005_Tablet_Module.Add_To_Cart(TC005_Tablet_Module.java:46)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suiteparallel-class-failed -->
+          <div class="suite-Suiteparallel-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.LoginFunctionality1</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_LF_001">
+                  </a> <!-- TC_LF_001 -->
+                  <span class="method-name">TC_LF_001</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_LF_002">
+                  </a> <!-- TC_LF_002 -->
+                  <span class="method-name">TC_LF_002</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suiteparallel-class-passed -->
+          <div class="suite-Suiteparallel-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC005_Tablet_Module</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
                   <a name="login">
@@ -145,22 +238,71 @@
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suiteparallel-class-passed -->
+          <div class="suite-Suiteparallel-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC001_AcntRegistration</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="acntreg">
+                  </a> <!-- acntreg -->
+                  <span class="method-name">acntreg</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suiteparallel-class-passed -->
+          <div class="suite-Suiteparallel-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC002_Staticregistartion</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="openregistrpage">
+                  </a> <!-- openregistrpage -->
+                  <span class="method-name">openregistrpage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="register">
+                  </a> <!-- register -->
+                  <span class="method-name">register</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suiteparallel-class-passed -->
         </div> <!-- panel Suiteparallel -->
         <div panel-name="test-xml-Suiteparallel" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\susha\eclipse-workspace\EcomMavenProject\src\test\java\testCases\mastertestng.xml</span>
+            <span class="header-content">C:\Users\susha\eclipse-workspace\EcomMavenProject\testng.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite parallel=&quot;tests&quot; name=&quot;Suiteparallel&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
-  &lt;test thread-count=&quot;5&quot; parallel=&quot;tests&quot; name=&quot;Testparalleledge&quot;&gt;
+&lt;suite name=&quot;Suiteparallel&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utilities.ExtentReportManager&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;parameter name=&quot;os&quot; value=&quot;Windows&quot;/&gt;
     &lt;parameter name=&quot;Browser&quot; value=&quot;chrome&quot;/&gt;
     &lt;classes&gt;
+      &lt;class name=&quot;testCases.LoginFunctionality1&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;TC_LF_001&quot;/&gt;
+          &lt;include name=&quot;TC_LF_002&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- testCases.LoginFunctionality1 --&gt;
+      &lt;class name=&quot;testCases.TC001_AcntRegistration&quot;/&gt;
+      &lt;class name=&quot;testCases.TC002_Staticregistartion&quot;/&gt;
       &lt;class name=&quot;testCases.TC005_Tablet_Module&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Testparalleledge --&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suiteparallel --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -172,7 +314,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Testparalleledge (1 class)</span>
+                <span class="test-name">Test (4 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -182,6 +324,46 @@
             <span class="header-content">Groups for Suiteparallel</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">Regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC_LF_001</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC_LF_002</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">master</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC_LF_001</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">acntreg</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">sanity</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">TC_LF_001</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">acntreg</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="times-Suiteparallel" class="panel">
@@ -198,20 +380,40 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(2);
+data.addRows(7);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'Add_To_Cart')
-data.setCell(0, 2, 'testCases.TC005_Tablet_Module')
-data.setCell(0, 3, 3594);
+data.setCell(0, 1, 'TC_LF_002')
+data.setCell(0, 2, 'testCases.LoginFunctionality1')
+data.setCell(0, 3, 3747);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'login')
-data.setCell(1, 2, 'testCases.TC005_Tablet_Module')
-data.setCell(1, 3, 687);
+data.setCell(1, 1, 'TC_LF_001')
+data.setCell(1, 2, 'testCases.LoginFunctionality1')
+data.setCell(1, 3, 3393);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'acntreg')
+data.setCell(2, 2, 'testCases.TC001_AcntRegistration')
+data.setCell(2, 3, 2510);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'register')
+data.setCell(3, 2, 'testCases.TC002_Staticregistartion')
+data.setCell(3, 3, 1538);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'Add_To_Cart')
+data.setCell(4, 2, 'testCases.TC005_Tablet_Module')
+data.setCell(4, 3, 1162);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'login')
+data.setCell(5, 2, 'testCases.TC005_Tablet_Module')
+data.setCell(5, 3, 805);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'openregistrpage')
+data.setCell(6, 2, 'testCases.TC002_Staticregistartion')
+data.setCell(6, 3, 451);
 window.suiteTableData['Suiteparallel']= { tableData: data, tableDiv: 'times-div-Suiteparallel'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 7 seconds</span>
+              <span class="suite-total-time">Total running time: 13 seconds</span>
               <div id="times-div-Suiteparallel">
               </div> <!-- times-div-Suiteparallel -->
             </div> <!-- times-div -->
@@ -226,9 +428,16 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Suiteparallel" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">0 ignored methods</span>
+            <span class="header-content">1 ignored method</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testCases.LoginFunctionality1</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">TC_LF_003</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Suiteparallel" class="panel">
@@ -237,22 +446,73 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">testCases.TC005_Tablet_Module</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">testCases.LoginFunctionality1</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setup(chrome)</span>
+                <span class="method-name">setup(Windows, chrome)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
-                <span class="method-name">login</span>
-                <span class="method-start">2981 ms</span>
+                <span class="method-name">TC_LF_001</span>
+                <span class="method-start">2506 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">Add_To_Cart</span>
-                <span class="method-start">3672 ms</span>
+                <span class="method-name">TC_LF_002</span>
+                <span class="method-start">5929 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC001_AcntRegistration</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup(chrome)</span>
+                <span class="method-start">9684 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">acntreg</span>
+                <span class="method-start">13294 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">7270 ms</span>
+                <span class="method-start">15804 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC002_Staticregistartion</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup(chrome)</span>
+                <span class="method-start">16128 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">openregistrpage</span>
+                <span class="method-start">18157 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">register</span>
+                <span class="method-start">18608 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">20154 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.TC005_Tablet_Module</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup(chrome)</span>
+                <span class="method-start">20490 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">login</span>
+                <span class="method-start">24429 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Add_To_Cart</span>
+                <span class="method-start">25237 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">26586 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

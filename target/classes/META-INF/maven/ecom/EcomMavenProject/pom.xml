@@ -25,7 +25,7 @@
     <version>3.5.5</version>
     <configuration>
         <suiteXmlFiles>
-            <suiteXmlFile>src/test/java/testCases/mastertestng.xml</suiteXmlFile>
+            <suiteXmlFile>C:\Users\susha\eclipse-workspace\EcomMavenProject\testng.xml</suiteXmlFile>
         </suiteXmlFiles>
     </configuration>
 </plugin>
