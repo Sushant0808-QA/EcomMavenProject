@@ -12,10 +12,7 @@
   
     <classes>
       <class name="testCases.LoginFunctionality1">
-      <methods>
-      <include name="TC_LF_001"/>
-      <include name="TC_LF_002"/>
-      </methods>
+    
          
       </class>
       <class name="testCases.TC001_AcntRegistration"></class>

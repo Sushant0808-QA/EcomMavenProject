@@ -14,6 +14,7 @@ import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.AfterClass;
@@ -34,7 +35,14 @@ public class BaseClass2 {
 		
 		 switch(br)
 		{
-		case "chrome": driver = new ChromeDriver(); break;
+		case "chrome": ChromeOptions options = new ChromeOptions();
+
+        options.addArguments("--headless=new");
+        options.addArguments("--window-size=1920,1080");
+
+        driver = new ChromeDriver(options);
+
+        break;
 		case "edge" : driver = new EdgeDriver(); break;
 		case "firefox" : driver = new FirefoxDriver(); break;
 		default : System.out.println("browser not found"); return;
