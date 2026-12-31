@@ -25,3 +25,8 @@
 2026-12-31 17:49:42 INFO  TC001_AcntRegistration:29 - provide customer details
 2026-12-31 17:49:44 INFO  TC001_AcntRegistration:41 - Validation expected message
 2026-12-31 17:49:44 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-31 18:23:22 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\testng.xml
+
+2026-12-31 18:24:32 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
+2026-12-31 18:24:42 ERROR TC001_AcntRegistration:48 - test failed

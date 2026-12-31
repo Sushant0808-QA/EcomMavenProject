@@ -44,12 +44,7 @@ public Properties p;
 
 		switch(br.toLowerCase())
 		{
-		case "chrome" : ChromeOptions options = new ChromeOptions();
-
-        options.addArguments("--headless=new");
-        options.addArguments("--window-size=1920,1080");
-
-        driver = new ChromeDriver(options);
+		case "chrome" : driver = new ChromeDriver();
 
         break;
 		case "edge" : driver = new EdgeDriver(); break;
