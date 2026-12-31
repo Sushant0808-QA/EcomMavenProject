@@ -39,6 +39,12 @@ public class loginForAllCase extends basePage {
 	@FindBy (xpath = "//div[normalize-space()='Warning: No match for E-Mail Address and/or Password.']")
 	WebElement InvalidEmailPassError;
 	
+	@FindBy (xpath = "//input[@id='input-password']/following-sibling::a[text()='Forgotten Password']")
+	WebElement ForgotPasswordLink;
+	
+	@FindBy (xpath = "//h1[text()='Forgot Your Password?']")
+	WebElement ForgotPasswordPage;
+	
 	
 	public void ClickMyAcc ()
 	{
@@ -106,6 +112,22 @@ public class loginForAllCase extends basePage {
 	{
 		return InvalidEmailPassError.isDisplayed();
 	}
+	
+	public Boolean ForgotPasswordLinkAvailable()
+	{
+		return ForgotPasswordLink.isDisplayed();
+	}
+	
+	public void ClickOnForgotPasswordLink()
+	{
+		ForgotPasswordLink.click();
+	}
+	
+	public Boolean VerifyForgotPasswordPage()
+	{
+		return ForgotPasswordPage.isDisplayed();
+	}
+	
 	
 		
 
