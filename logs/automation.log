@@ -1,12 +1,15 @@
-2026-12-30 12:07:25 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
-2026-12-30 12:07:25 INFO  TC001_AcntRegistration:21 - click on my account
-2026-12-30 12:07:26 INFO  TC001_AcntRegistration:24 - click on registar button
-2026-12-30 12:07:26 INFO  TC001_AcntRegistration:29 - provide customer details
-2026-12-30 12:07:28 INFO  TC001_AcntRegistration:41 - Validation expected message
-2026-12-30 12:07:28 INFO  TC001_AcntRegistration:53 -  test case finished
-2026-12-30 13:32:38 INFO  TC001_AcntRegistration:16 - **Starting AcntRegistration_test_case**
-2026-12-30 13:32:38 INFO  TC001_AcntRegistration:21 - click on my account
-2026-12-30 13:32:38 INFO  TC001_AcntRegistration:24 - click on registar button
-2026-12-30 13:32:38 INFO  TC001_AcntRegistration:29 - provide customer details
-2026-12-30 13:32:41 INFO  TC001_AcntRegistration:41 - Validation expected message
-2026-12-30 13:32:41 INFO  TC001_AcntRegistration:53 -  test case finished
+2026-12-31 11:53:34 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\Sushanttestng.xml
+
+2026-12-31 11:56:43 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\Sushanttestng.xml
+
+2026-12-31 11:58:05 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\Sushanttestng.xml
+
+2026-12-31 12:01:41 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\Sushanttestng.xml
+
+2026-12-31 12:17:13 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\susha\eclipse-workspace\EcomMavenProject\Sushanttestng.xml
+
