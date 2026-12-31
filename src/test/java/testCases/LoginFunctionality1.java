@@ -32,6 +32,9 @@ public class LoginFunctionality1 extends BaseClass2 {
 			lgn.clicklogoutbutton();
 
 			Assert.assertTrue(true);
+			
+			Assert.assertTrue(true);
+
 
 		}
 
