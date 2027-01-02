@@ -12,7 +12,7 @@ import pageObject.loginForAllCase;
 import testBase.BaseClass2;
 import testBase.BaseClassPractice;
 
-public class SearchFunctionality extends BaseClassPractice {
+public class SearchFunctionality extends BaseClass2 {
 	
 	@Test (priority=1, groups={"sanity"})
 	void search_iMac_Product()
