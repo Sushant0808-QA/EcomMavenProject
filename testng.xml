@@ -11,10 +11,8 @@
   <parameter name="Browser" value="chrome"/>
   
     <classes>
-      <class name="testCases.LoginFunctionality1">
-    
-         
-      </class>
+      <class name="testCases.LoginFunctionality1"/>
+       <class name="testCases.Search_Functionality"></class>
       <class name="testCases.TC001_AcntRegistration"></class>
       <class name="testCases.TC002_Staticregistartion"></class>
             <class name="testCases.TC005_Tablet_Module"></class>
