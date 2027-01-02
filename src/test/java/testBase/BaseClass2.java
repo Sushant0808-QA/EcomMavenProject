@@ -35,9 +35,7 @@ public class BaseClass2 {
 		
 		 switch(br)
 		{
-		case "chrome":   driver = new ChromeDriver();
-
-        break;
+		case "chrome":   driver = new ChromeDriver(); break;
 		case "edge" : driver = new EdgeDriver(); break;
 		case "firefox" : driver = new FirefoxDriver(); break;
 		default : System.out.println("browser not found"); return;
